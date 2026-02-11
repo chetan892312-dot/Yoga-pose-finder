@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #00897b;
+  color: white;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+.controls input,
+.controls select,
+.controls button {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.controls button {
+  background: #00897b;
+  color: white;
+  cursor: pointer;
+}
+
+.pose-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.pose-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.pose-card:hover {
+  transform: scale(1.05);
+}
+
+.pose-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.pose-card .content {
+  padding: 10px;
+}
+
+.pose-card h3 {
+  color: #00695c;
+}
+
+.pose-card p {
+  font-size: 14px;
+}
+
+.planner {
+  text-align: center;
+  padding: 20px;
+  background: #004d40;
+  color: white;
+}
+
+#timer {
+  font-size: 32px;
+  margin: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #00251a;
+  color: white;
+}
